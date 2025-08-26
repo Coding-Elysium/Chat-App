@@ -2,9 +2,10 @@ import Sidebar from "../components/Sidebar";
 import ChatContainer from "../components/ChatContainer";
 import RightSideBar from "../components/RightSidebar";
 import { useState } from "react";
+import type { User } from "../interface/interface";
 
 const HomePage = () => {
-  const [selectedUser, setSelectedUser] = useState(false);
+  const [selectedUser, setSelectedUser] = useState<User | null>(null);
 
   return (
     <div className="border h-screen w-full sm:px-[15%] sm:py-[5%]">
@@ -16,10 +17,12 @@ const HomePage = () => {
               : "md:grid-cols-2"
           }`}
       >
-        <Sidebar />
-        <ChatContainer />
-        <RightSideBar />
+        <Sidebar selectedUser={selectedUser} setSelectedUser={setSelectedUser}/>
+        <ChatContainer selectedUser ={selectedUser} setSelectedUser={setSelectedUser}/>
+        <RightSideBar selectedUser ={selectedUser} setSelectedUser={setSelectedUser}/>
       </div>
+
+      
     </div>
   );
 };

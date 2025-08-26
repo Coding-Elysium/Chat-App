@@ -14,14 +14,14 @@ const router = createBrowserRouter([
         element: <HomePage />,
       },
       {
+        path: "/login",
+        element: <LoginPage />,
+      },
+      {
         path: "/profile",
         element: <ProfilePage />,
       },
     ],
-  },
-  {
-    path: "/login",
-    element: <LoginPage />,
   },
 ]);
 
