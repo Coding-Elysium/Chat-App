@@ -1,7 +1,7 @@
 const RightSideBar = () => {
   return (
     <div>
-      <h1>RightSideBar</h1>
+      <h1 className="text-white">RightSideBar</h1>
     </div>
   );
 };

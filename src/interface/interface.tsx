@@ -17,3 +17,8 @@ export interface Message {
 }
 
 export type ImagesDummyData = string[];
+
+export interface SidebarProps {
+  selectedUser?: boolean,
+  setSelectedUser?: React.Dispatch<React.SetStateAction<boolean>>;
+}
